@@ -23,7 +23,7 @@
     "setup": "npm ci && hmpps-npm-script-run-allowlist"
   },
   "engines": {
-    "node": "^24.22.3",
+    "node": "^26.13.1",
     "npm": "^11"
   },
   "lint-staged": {
@@ -34,11 +34,6 @@
     "*.json": [
       "prettier --write"
     ]
-  },
-  "overrides": {
-    "@ministryofjustice/frontend": {
-      "moment": "2.31.0"
-    }
   },
   "dependencies": {
     "@aws-sdk/client-sqs": "^3.1045.0",
@@ -75,7 +70,7 @@
   },
   "devDependencies": {
     "@jgoz/esbuild-plugin-typecheck": "^5.0.0",
-    "@ministryofjustice/hmpps-npm-script-allowlist": "0.0.4",
+    "@ministryofjustice/hmpps-npm-script-allowlist": "0.1.0",
     "@types/bunyan": "^1.8.11",
     "@types/bunyan-format": "^0.2.9",
     "@types/compression": "^1.8.1",
@@ -127,11 +122,30 @@
     "typescript-eslint": "^8.59.3"
   },
   "overrides": {
+    "@ministryofjustice/frontend": {
+      "moment": "2.31.0"
+    },
+    "@jest/reporters": {
+      "glob": "14.0.7"
+    },
+    "@npmcli/package-json": {
+      "glob": "14.0.7"
+    },
+    "jest-config": {
+      "glob": "14.0.7"
+    },
+    "jest-runtime": {
+      "glob": "14.0.7"
+    },
+    "test-exclude": {
+      "glob": "14.0.7"
+    },
     "csurf": {
       "cookie": "1.0.2"
     },
     "diff": "9.0.0",
     "serialize-javascript": "7.1.3",
-    "shell-quote": ">=1.9.0"
+    "shell-quote": ">=1.9.0",
+    "tar": "8.1.2"
   }
 }
